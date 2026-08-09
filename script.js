@@ -1,3 +1,6 @@
+let jumpSound = new Audio("jump-sound.mp3");
+let crashSound = new Audio("crash-sound.mp3");
+
 let board;
 let boardWidth = 750;
 let boardHeight = 250;
@@ -82,6 +85,7 @@ function update() {
 
         if (detectCollision(dino, cactus)) {
             gameOver = true;
+            crashSound.play();
             dinoImg.src = "./images/dino-dead.png";
             dinoImg.onload = function() {
                 context.drawImage(dinoImg, dino.x, dino.y, dino.width, dino.height);
@@ -101,7 +105,8 @@ function moveDino(e) {
     }
 
     if ((e.code == "Space" || e.code == "ArrowUp") && dino.y == dinoY) {
-        velocityY = -10
+        velocityY = -10;
+        jumpSound.play();
     }
 }
 
