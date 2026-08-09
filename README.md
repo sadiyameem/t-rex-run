@@ -1,7 +1,7 @@
 # Chrome Dino Run Game
 
 # Description
-- This is a simple browser based chrome dino run game where the player will controls a dinosaur and jump over obstacles (cactus) while trying to get a high score.
+- This is a simple browser based chrome dino run game where the player will controls a dinosaur and jump over obstacles (cactus) while trying to get a high score. You can also change the color of the background by clicking the button, you can also change it while you play by just clicking it once and while you play the background changes as you play.
 
 # Features
 - Jumping using space and arrow key
