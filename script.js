@@ -147,3 +147,14 @@ function detectCollision(a, b) {
             a.y < b.y + b.height &&
             a.y + a.height > b.y;
 }
+
+const btn = document.getElementById("btn");
+
+btn.addEventListener("click", () => {
+    document.body.style.background = randomBg();
+    console.log(randomBg());
+});
+
+function randomBg() {
+    return `hsl(${Math.floor(Math.random() * 360)}, 100%, 50%)`;
+}
