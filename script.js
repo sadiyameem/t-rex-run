@@ -1,5 +1,5 @@
-let jumpSound = new Audio("jump-sound.mp3");
-let crashSound = new Audio("crash-sound.mp3");
+let jumpSound = new Audio("./sounds/jump-sound.mp3");
+let crashSound = new Audio("./sounds/crash-sound.mp3");
 
 let board;
 let boardWidth = 750;
